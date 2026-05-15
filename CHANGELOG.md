@@ -1,5 +1,18 @@
 # Changelog
 
+## [5.3.0](https://github.com/deepgram/deepgram-js-sdk/compare/v5.2.0...v5.3.0) (2026-05-15)
+
+
+### Features
+
+* (regen) diarization v2 batch GA, listen-provider dedup, think/models route fix ([#499](https://github.com/deepgram/deepgram-js-sdk/issues/499)) ([b015e1f](https://github.com/deepgram/deepgram-js-sdk/commit/b015e1f9ae8292f9f1479da0341badb64c68b82a))
+* restore AgentV1SettingsAgentContextListenProviderV2.LanguageHint nested namespace ([ace680a](https://github.com/deepgram/deepgram-js-sdk/commit/ace680ae192d85dcb5f54268984ccf0866aa62e9))
+
+
+### Bug Fixes
+
+* restore client.fetch() default baseUrl to api.deepgram.com ([56b8ce5](https://github.com/deepgram/deepgram-js-sdk/commit/56b8ce555c09842e6021fcb889e4aff9e87b151d))
+
 ## [5.2.0](https://github.com/deepgram/deepgram-js-sdk/compare/v5.1.0...v5.2.0) (2026-05-12)
 
 
